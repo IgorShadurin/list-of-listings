@@ -2,7 +2,7 @@
 
 # MCP & Agent Publishing
 
-**62** publication and discovery listings for this category.
+**63** publication and discovery listings for this category.
 
 [← Browse all categories](../README.md#categories) · [Structured JSON](../data/listings.json) · [Contribute](../CONTRIBUTING.md)
 
@@ -46,6 +46,7 @@
 | [lilialla/awesome-legal-ai-zh](https://github.com/lilialla/awesome-legal-ai-zh)<br><sub>📚 给中国律师/法务的一站式开源 AI 工具地图｜200+ 个 gh 核验开源仓·按工作场景分类·能否商用标注｜awesome list</sub> | ai tool, mcp server | [pull request](https://github.com/lilialla/awesome-legal-ai-zh/pulls) · [rules](https://github.com/lilialla/awesome-legal-ai-zh/blob/main/CONTRIBUTING.md)<br><sub>no hard threshold detected</sub> | ⭐ 78<br><sub>created 2026-06-07 · pushed 2026-07-06</sub> |
 | [lirantal/awesome-mcp-best-practices](https://github.com/lirantal/awesome-mcp-best-practices)<br><sub>Build Awesome MCPs with Awesome Best Practices for MCP Servers and MCP Clients</sub> | ai tool, mcp server | [pull request](https://github.com/lirantal/awesome-mcp-best-practices/pulls) · [rules](https://github.com/lirantal/awesome-mcp-best-practices/blob/main/CONTRIBUTING.md)<br><sub>Include a concise description.</sub> | ⭐ 78<br><sub>created 2025-05-13 · pushed 2026-06-14</sub> |
 | [GenAI-Gurus/awesome-eu-ai-act](https://github.com/GenAI-Gurus/awesome-eu-ai-act)<br><sub>Curated tools, official sources, OSS, templates, and guides for EU AI Act compliance.</sub> | ai tool | [pull request](https://github.com/GenAI-Gurus/awesome-eu-ai-act/pulls) · [rules](https://github.com/GenAI-Gurus/awesome-eu-ai-act/blob/main/CONTRIBUTING.md)<br><sub>Include a concise description.</sub> | ⭐ 77<br><sub>created 2024-01-08 · pushed 2026-06-27</sub> |
+| [Altworthy](https://altworthy.com/)<br><sub>Submit software as an alternative to Big Tech apps and check the review status through MCP.</sub> | app, website, ai tool | [mcp tool](https://altworthy.com/submit) · [rules](https://altworthy.com/terms)<br><sub>Submit working software on a website you control.</sub> | MCP: native write<br><sub>verified</sub> |
 | [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)<br><sub>Community-maintained awesome list of MCP servers accepting additions by pull request.</sub> | mcp server, open source project | [pull request](https://github.com/punkpeye/awesome-mcp-servers/pulls)<br><sub>Add a repository link and concise, accurate description.</sub> | MCP: indirect via github mcp<br><sub>verified</sub> |
 | [BrewPage](https://brewpage.app/api)<br><sub>MCP publisher for HTML, Markdown, files, JSON, key-value data, and multi-file sites.</sub> | website, app | [mcp tool](https://brewpage.app/api)<br><sub>Default retention is 15 days; maximum retention is 30 days.</sub> | MCP: native write<br><sub>verified</sub> |
 | [Cline MCP Marketplace](https://github.com/cline/mcp-marketplace)<br><sub>Cline's curated MCP marketplace accepts candidates through a structured GitHub issue.</sub> | mcp server, open source project | [github issue](https://github.com/cline/mcp-marketplace/issues/new/choose)<br><sub>Provide the repository URL, a 400×400 PNG icon, and a reason for inclus…</sub> | MCP: indirect via github mcp<br><sub>verified</sub> |

@@ -1,7 +1,45 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-07-16",
+  "updated_at": "2026-12-30",
   "listings": [
+    {
+      "id": "mcp-altworthy",
+      "name": "Altworthy",
+      "description": "Submit software as an alternative to Big Tech apps and check the review status through MCP.",
+      "url": "https://altworthy.com/",
+      "platform": "mcp",
+      "category": "MCP & Agent Publishing",
+      "accepts": ["app", "website", "ai-tool"],
+      "publication_scope": "directory-listing",
+      "submission": {
+        "url": "https://altworthy.com/submit",
+        "guidelines_url": "https://altworthy.com/terms",
+        "method": "mcp-tool",
+        "status": "verified",
+        "mcp_write_level": "native_write",
+        "tool_names": ["submit_product", "get_submission", "propose_change"],
+        "auth": "OAuth 2.1 for MCP submissions, corrections and status checks",
+        "review": "Automated checks with human review for uncertain cases",
+        "cost": "free",
+        "last_verified": "2026-12-30"
+      },
+      "requirements": {
+        "minimum_stars": null,
+        "minimum_project_age_days": null,
+        "open_source_required": null,
+        "public_repository_required": null,
+        "public_endpoint_required": true,
+        "account_required": "Sign in before submitting",
+        "rules_summary": ["Submit working software on a website you control.", "Products owned by a listed tech giant, placeholders and waitlists are excluded.", "The domain is checked for age, safety and duplicates."]
+      },
+      "automation": { "machine_submittable": true, "agent_automatable_via": ["native_mcp"] },
+      "evidence": [
+        { "url": "https://altworthy.com/agents", "claim": "Hosted MCP endpoint, tool names, anonymous lookup access and sign-in for contributions." },
+        { "url": "https://altworthy.com/submit", "claim": "Free submission, domain checks and review process." },
+        { "url": "https://altworthy.com/terms", "claim": "Eligibility, ownership exclusions and listing rules." }
+      ],
+      "tags": ["mcp", "software", "alternatives", "directory"]
+    },
     {
       "id": "mcp-mcpub",
       "name": "mcpub",
