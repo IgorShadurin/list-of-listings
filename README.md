@@ -6,10 +6,10 @@
 
 **Where to publish, launch, and promote apps, sites, libraries, AI tools, MCP servers, and open-source projects.**
 
-[![Listings](https://img.shields.io/badge/listings-1%2C387-5b5bd6?style=for-the-badge)](data/listings.json)
+[![Listings](https://img.shields.io/badge/listings-1%2C388-5b5bd6?style=for-the-badge)](data/listings.json)
 [![GitHub lists](https://img.shields.io/badge/GitHub_lists-787-181717?style=for-the-badge&logo=github)](#categories)
 [![Web channels](https://img.shields.io/badge/web_channels-579-0ea5e9?style=for-the-badge)](#categories)
-[![MCP native writes](https://img.shields.io/badge/MCP_native_writes-13-8b5cf6?style=for-the-badge)](#mcp-curated-agent-ready-publishing)
+[![MCP native writes](https://img.shields.io/badge/MCP_native_writes-14-8b5cf6?style=for-the-badge)](#mcp-curated-agent-ready-publishing)
 
 [Browse categories](#categories) · [Browse the JSON](data/listings.json) · [Search from the terminal](#search-and-automate) · [Connect through MCP](#mcp-server) · [Contribute](CONTRIBUTING.md)
 
@@ -20,7 +20,7 @@
 
 ## Categories
 
-Browse all **1,387** entries by category. Each link opens a separate generated page, so the root README stays easy to scan while every category retains its complete listing table.
+Browse all **1,388** entries by category. Each link opens a separate generated page, so the root README stays easy to scan while every category retains its complete listing table.
 
 - [List of Listings](#list-of-listings)
   - [AI & Machine Learning](categories/ai-machine-learning.md) — 171 listings
@@ -38,7 +38,7 @@ Browse all **1,387** entries by category. Each link opens a separate generated p
   - [Integration Marketplaces](categories/integration-marketplaces.md) — 7 listings
   - [Languages & Frameworks](categories/languages-frameworks.md) — 77 listings
   - [Launch & Product Directories](categories/launch-product-directories.md) — 399 listings
-  - [MCP & Agent Publishing](categories/mcp-agent-publishing.md) — 62 listings
+  - [MCP & Agent Publishing](categories/mcp-agent-publishing.md) — 63 listings
   - [Mobile & Desktop](categories/mobile-desktop.md) — 40 listings
   - [Open Source & Self-hosted](categories/open-source-self-hosted.md) — 32 listings
   - [Package & Developer Registries](categories/package-developer-registries.md) — 16 listings
@@ -51,12 +51,12 @@ Browse all **1,387** entries by category. Each link opens a separate generated p
 
 | Catalog | Count | What it means |
 |---|---:|---|
-| All deduplicated listings | **1,387** | GitHub curated lists, web launch channels, and MCP publishing targets |
+| All deduplicated listings | **1,388** | GitHub curated lists, web launch channels, and MCP publishing targets |
 | GitHub-hosted curated lists | **787** | Active, non-fork awesome-list repositories found with recorded `gh` queries |
 | Web directories and communities | **579** | Imported from an attributed open dataset; individual availability needs rechecking |
-| Listings with rules or a rules link | **591** | A contribution file, hard rule, or manually verified requirement is available |
-| Primary-source verified channels | **72** | High-value web and MCP targets checked against first-party publishing documentation |
-| MCP-native write targets | **13** | The documented workflow can publish through an MCP tool, not merely discover through MCP |
+| Listings with rules or a rules link | **592** | A contribution file, hard rule, or manually verified requirement is available |
+| Primary-source verified channels | **73** | High-value web and MCP targets checked against first-party publishing documentation |
+| MCP-native write targets | **14** | The documented workflow can publish through an MCP tool, not merely discover through MCP |
 | Definite dead links excluded | **37** | Source-claimed web rows still returning HTTP 404 or 410 after a GET retry were removed |
 | Off-topic GitHub candidates excluded | **466** | Topic matches lacking list semantics, project-artifact fit, or a contribution signal were removed |
 | GitHub stars represented | **4,899,414** | Popularity signal only; stars do not prove acceptance |
